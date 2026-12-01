@@ -385,6 +385,17 @@ body.con-regalo{overflow:hidden}
 .estado.mal{background:#FBE9E6;padding:14px 18px;border-left:4px solid var(--coral-t);color:#7A2E24}
 .form .boton[disabled]{opacity:.55;cursor:default}
 .legal{font-size:.78rem;color:var(--gris);margin-top:14px}
+.legal a,.chk a{color:var(--malva-t);text-decoration:underline;text-underline-offset:3px}
+.enlace-pie{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.enlace-pie:hover{color:var(--blanco)}
+#privacidad{border:0;border-radius:var(--r-l);padding:0;max-width:min(560px,calc(100vw - 32px));width:100%;background:var(--blanco);color:var(--noche);box-shadow:0 30px 80px rgba(20,35,58,.35)}
+#privacidad::backdrop{background:rgba(4,17,61,.6)}
+.priv{padding:32px 30px 30px;max-height:min(80vh,640px);overflow:auto;position:relative}
+.priv h2{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;margin:0 36px 14px 0}
+.priv h3{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--malva-t);margin:18px 0 4px}
+.priv p{margin:0;font-size:.95rem;line-height:1.5;color:var(--gris)}
+.cerrar-priv{position:absolute;top:14px;right:16px;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--linea);background:var(--blanco);font-size:1.4rem;line-height:1;cursor:pointer;color:var(--noche)}
+.cerrar-priv:focus-visible,.enlace-pie:focus-visible{outline:3px solid var(--malva-t);outline-offset:2px}
 .cierre-final{margin-top:60px;text-align:center}
 .cierre-final h3{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;margin-bottom:20px}
 .pie .logos{display:flex;align-items:center;gap:10px}
@@ -617,14 +628,14 @@ body.con-regalo{overflow:hidden}
         <img class="foto" src="assets/03-practica.jpg" width="1254" height="1254" alt="Manos escribiendo en una libreta junto a una taza y una planta">
         <div class="nivel-cuerpo">
           <h3>Mediciones y práctica individual</h3>
-          <p>Mediciones para saber desde dónde partes y cómo avanzas, y práctica breve entre talleres.</p>
+          <p>Mediciones para saber desde dónde partes y cómo avanzas, práctica breve entre talleres y una app para hacer seguimiento de tu programa.</p>
         </div>
       </article>
       <article class="nivel">
         <img class="foto" src="assets/04-comunidad.jpg" width="1254" height="1254" alt="Cuatro mujeres abrazadas y riendo, unidas por una misma cuerda coral">
         <div class="nivel-cuerpo">
           <h3>Acompañamiento cercano</h3>
-          <p>Una comunidad en WhatsApp donde compartes avances y dudas, sin juicio. No avanzas sola.</p>
+          <p>Una comunidad de WhatsApp creada para este programa, donde compartes avances y dudas, sin juicio. No avanzas sola.</p>
         </div>
       </article>
     </div>
@@ -704,7 +715,6 @@ body.con-regalo{overflow:hidden}
         <div class="faq">
           <h3 style="font-size:1.1rem;margin-bottom:12px">Preguntas frecuentes</h3>
           <details><summary>¿Tiene costo?</summary><p>No. Tiene un valor de 297 € por persona y Neos5 te lo regala por Navidad. Solo te pedimos compromiso.</p></details>
-          <details><summary>¿Quedan grabados los talleres?</summary><p>Lo confirmaremos al enviarte el acceso. Te recomendamos asistir en vivo para practicar.</p></details>
           <details><summary>¿Qué pasa si no puedo asistir a uno?</summary><p>Escríbenos por la comunidad y te indicaremos cómo ponerte al día.</p></details>
           <details><summary>¿Es terapia?</summary><p>No. Es un programa de formación y desarrollo personal, y no sustituye la atención psicológica o médica profesional.</p></details>
           <details><summary>¿Cómo entro a la comunidad?</summary><p>Cuando confirmemos tu inscripción te enviaremos el acceso al grupo de WhatsApp.</p></details>
@@ -738,11 +748,11 @@ body.con-regalo{overflow:hidden}
         </fieldset>
         <div class="campo"><label for="f-meta">¿Qué te gustaría lograr en 2027? <span class="opc">(opcional)</span></label><textarea id="f-meta" name="meta2027"></textarea></div>
         <label class="chk"><input type="checkbox" name="compromiso" required><span>Me comprometo a asistir a los talleres, hacer las prácticas y participar en la comunidad.</span></label>
-        <label class="chk"><input type="checkbox" name="privacidad" required><span>Acepto que usen mis datos para gestionar mi inscripción y comunicarse conmigo sobre el programa.</span></label>
+        <label class="chk"><input type="checkbox" name="privacidad" required><span>Acepto que usen mis datos para gestionar mi inscripción y comunicarse conmigo sobre el programa, según la <a href="#privacidad" class="abrir-priv">política de privacidad</a>.</span></label>
         <div class="trampa" aria-hidden="true"><label>No completar este campo<input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
         <button class="boton" type="submit" id="enviar">Quiero mi cupo</button>
         <div class="estado" id="estado" role="status" aria-live="polite"></div>
-        <p class="legal">Tus datos se usarán solo para esta inscripción.</p>
+        <p class="legal">Tus datos se usarán solo para esta inscripción. <a href="#privacidad" class="abrir-priv">Política de privacidad</a></p>
       </form>
     </div>
     <div class="cierre-final">
@@ -758,13 +768,39 @@ body.con-regalo{overflow:hidden}
 <footer class="pie">
   <div class="c">
     <div class="logos"><img src="assets/logo-neos5.jpg" alt="Neos5"><span><b>Regalo de Neos5</b> · NeuroWellness Learning</span></div>
-    <span>Diciembre 2026</span>
+    <span><button type="button" class="abrir-priv enlace-pie">Política de privacidad</button> · Diciembre 2026</span>
   </div>
 </footer>
+
+<dialog id="privacidad" aria-labelledby="priv-t">
+  <div class="priv">
+    <button type="button" class="cerrar-priv" aria-label="Cerrar">&times;</button>
+    <h2 id="priv-t">Política de privacidad</h2>
+    <h3>Quién usa tus datos</h3>
+    <p>María Alejandra Urdaneta Ramírez (NeuroWellness Learning), con sede en Madrid. Contacto: <b>info@marialeurdaneta.com</b>.</p>
+    <h3>Qué datos pedimos</h3>
+    <p>Nombre, correo electrónico, WhatsApp y, si quieres compartirlo, lo que te gustaría lograr en 2027.</p>
+    <h3>Para qué los usamos</h3>
+    <p>Para gestionar tu inscripción en el programa y escribirte sobre él: confirmar tu cupo, enviarte los accesos y avisarte de los talleres.</p>
+    <h3>Por qué podemos usarlos</h3>
+    <p>Porque nos lo autorizas al marcar la casilla del formulario. Puedes retirar ese permiso cuando quieras.</p>
+    <h3>Dónde se guardan</h3>
+    <p>En una hoja de cálculo privada de Google Drive a la que solo accede NeuroWellness Learning. No vendemos tus datos.</p>
+    <h3>Cuánto tiempo</h3>
+    <p>Mientras dure el programa y su seguimiento, o hasta que pidas que los borremos.</p>
+    <h3>Tus derechos</h3>
+    <p>Puedes pedir acceso, corrección, borrado, limitación, oposición o portabilidad de tus datos escribiendo al correo de contacto. Si crees que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+  </div>
+</dialog>
 
 <script>
 (function(){
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+var dlg=document.getElementById("privacidad");
+function abrirPriv(e){e.preventDefault();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");}
+document.querySelectorAll(".abrir-priv").forEach(function(a){a.addEventListener("click",abrirPriv);});
+dlg.querySelector(".cerrar-priv").addEventListener("click",function(){dlg.close();});
+dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close();});
 var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ===== CONFIGURACIÓN (editar aquí) ===== */
