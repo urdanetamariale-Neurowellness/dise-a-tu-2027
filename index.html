@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regalo de Neos5 | Ten el 2027 que sueñas</title>
+<meta name="description" content="Un regalo de Navidad de Neos5 con NeuroWellness Learning: cuatro talleres prácticos en vivo para cerrar este año desde la gratitud y empezar 2027 conectada contigo, con tu propósito y tus metas. Cupos limitados.">
+<meta property="og:title" content="Neos5 tiene un regalo para ti">
+<meta property="og:description" content="Cuatro talleres prácticos en vivo para tener el 2027 que sueñas. Inscripción hasta el 8 de diciembre.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314233A'/%3E%3Cpath d='M15 39c7-18 12-23 17-14 5 10 10 13 17-3' fill='none' stroke='%23E9C8C8' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+
+:root{
+  --noche:#14233A; --noche-2:#22385A;
+  --malva:#9B6D80; --malva-t:#7E5467;
+  --blush:#E9C8C8; --blush-2:#F3E1DF;
+  --coral:#D99A8F; --coral-t:#A5645A;
+  --marfil:#F5F1EC; --blanco:#FFFDFB;
+  --gris:#5A6475; --linea:#E3D8D0;
+  --r-xl:28px; --r-l:20px; --r-s:10px;
+  --ancho:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--marfil);color:var(--noche);font-family:Montserrat,"Segoe UI",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+p{margin:0 0 .9em}
+h1,h2,h3,h4{margin:0;line-height:1.12;letter-spacing:-.015em}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--malva-t);outline-offset:3px;border-radius:6px}
+.c{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+
+/* Barra superior con progreso e índice */
+.barra{position:sticky;top:0;z-index:30;background:rgba(245,241,236,.95);backdrop-filter:blur(8px)}
+.barra .c{display:flex;align-items:center;gap:16px;height:60px}
+.marca{display:flex;align-items:center;text-decoration:none;flex:none}
+.marca img{display:block;width:138px;height:42px;object-fit:contain;object-position:left center}
+.cap-actual{font-size:.88rem;font-weight:600;color:var(--malva-t);margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn-indice{border:1.5px solid var(--noche);background:none;border-radius:999px;padding:7px 16px;font-weight:600;font-size:.85rem;cursor:pointer}
+.progreso{height:3px;background:var(--linea)}
+.progreso span{display:block;height:100%;width:0;background:var(--malva);transition:width .15s linear}
+.indice{position:fixed;inset:0;z-index:40;background:rgba(20,35,58,.55);display:none}
+.indice.abierto{display:block}
+.indice nav{position:absolute;right:16px;top:70px;width:min(360px,calc(100% - 32px));background:var(--blanco);border-radius:var(--r-l);padding:14px;box-shadow:0 20px 50px rgba(20,35,58,.25)}
+.indice ol{list-style:none;margin:0;padding:0;counter-reset:i}
+.indice li{counter-increment:i}
+.indice a{display:flex;gap:12px;align-items:center;padding:11px 12px;border-radius:12px;text-decoration:none;color:var(--noche);font-weight:600}
+.indice a::before{content:counter(i);width:28px;height:28px;border-radius:50%;background:var(--blush-2);display:grid;place-items:center;font-size:.8rem;color:var(--malva-t);flex:none}
+.indice a:hover,.indice a.activo{background:var(--blush-2)}
+
+/* Botones */
+.boton{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;background:var(--noche);color:var(--blanco);padding:14px 26px;font-weight:700;font-size:.95rem;text-decoration:none;cursor:pointer}
+.boton:hover{background:var(--noche-2)}
+.enlace{background:none;border:0;padding:0;font-weight:700;color:var(--malva-t);cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+
+/* Espacios para imágenes */
+.ph{background:linear-gradient(145deg,var(--blush) 0%,#E4CDD3 45%,#D9C2CC 100%);border-radius:var(--r-xl);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--malva-t);position:relative;overflow:hidden;padding:20px}
+.ph::after{content:"";position:absolute;inset:14px;border:1.5px dashed rgba(126,84,103,.45);border-radius:calc(var(--r-xl) - 10px)}
+.ph.imagen-contenedor{padding:0}
+.ph.imagen-contenedor::after{display:none}
+.ph b{font-size:.95rem}
+.ph small{font-size:.78rem;opacity:.85;max-width:26ch}
+.imagen-real{display:block;width:100%;height:100%;object-fit:cover}
+
+/* Capítulos */
+.cap{padding:110px 0}
+.cap-num{font-size:.9rem;font-weight:700;color:var(--malva-t);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.cap-num::before{content:"";width:28px;height:2px;background:var(--malva)}
+.cap h2{font-size:clamp(2rem,4.4vw,3.3rem);font-weight:800;max-width:28ch;margin-bottom:18px}
+.bajada{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--gris);max-width:78ch;margin-bottom:40px}
+.suave{background:var(--blush-2)}
+.oscuro{background:var(--noche);color:var(--blanco)}
+.oscuro .cap-num{color:var(--blush)}
+.oscuro .cap-num::before{background:var(--blush)}
+.oscuro .bajada{color:#C6CDD8}
+
+/* Portada */
+.portada{padding:56px 0 80px}
+.portada .c{position:relative;min-height:620px;display:flex;align-items:center;overflow:hidden;border-radius:var(--r-xl);padding:0}
+.portada .c::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(245,241,236,.98) 0%,rgba(245,241,236,.95) 39%,rgba(245,241,236,.58) 57%,rgba(245,241,236,0) 78%)}
+.portada .c > div{position:relative;z-index:2;width:58%;padding:56px}
+.para{display:inline-block;font-weight:600;font-size:.9rem;color:var(--malva-t);background:var(--blush-2);padding:7px 14px;border-radius:999px;margin-bottom:26px}
+.titulo{font-size:clamp(3rem,6.4vw,5.6rem);font-weight:800;letter-spacing:-.04em;line-height:.95;margin-bottom:14px}
+.titulo span{display:block;white-space:nowrap}
+.titulo span + span{color:var(--malva)}
+.lema{font-size:1.15rem;font-weight:700;margin-bottom:26px}
+.promesa{font-size:clamp(1.15rem,1.9vw,1.4rem);line-height:1.45;max-width:30ch;margin-bottom:30px}
+.claves{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.claves span{background:var(--blanco);border:1px solid var(--linea);border-radius:999px;padding:8px 14px;font-size:.88rem;font-weight:600}
+.portada .hero-img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;border-radius:var(--r-xl);box-shadow:0 24px 60px rgba(20,35,58,.10)}
+
+/* Tres niveles de transformación */
+.niveles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.nivel{background:var(--blanco);border-radius:var(--r-l);overflow:hidden;border:1px solid var(--linea)}
+.nivel img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.nivel-cuerpo{padding:22px}
+.nivel h3{font-size:1.18rem;margin-bottom:10px}
+.nivel p{font-size:.92rem;color:var(--gris)}
+.nivel .resultado{font-weight:700;color:var(--noche);border-top:1px solid var(--linea);padding-top:12px;margin-top:12px}
+.caracterizacion{background:var(--blanco);color:var(--noche);border-radius:var(--r-xl);padding:30px;margin-bottom:46px}
+.caracterizacion h3{font-size:1.45rem;margin-bottom:10px}
+.caracterizacion-intro{color:var(--gris);max-width:72ch}
+.fuentes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 14px}
+.fuente{background:var(--marfil);border-radius:var(--r-s);padding:18px}
+.fuente b{display:block;color:var(--malva-t);margin-bottom:7px}
+.fuente p{font-size:.92rem;margin:0}
+.sintesis{border-left:4px solid var(--coral);padding:4px 0 4px 18px;margin-top:18px}
+.sintesis b{display:block;margin-bottom:5px}
+.sintesis p{font-size:.92rem;margin:0;color:var(--gris)}
+
+/* Metas (capítulo 1) */
+.metas{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;align-items:start}
+.meta{grid-column:span 2;background:var(--blanco);border-radius:var(--r-l);border:1.5px solid transparent;transition:border-color .2s}
+.meta:nth-child(4),.meta:nth-child(5){grid-column:span 3}
+.meta > button{width:100%;text-align:left;background:none;border:0;padding:26px 24px;cursor:pointer;display:flex;flex-direction:column;gap:14px;min-height:190px}
+.meta .ico{width:52px;height:52px;border-radius:16px;background:var(--blush-2);display:grid;place-items:center}
+.meta .ico svg{width:28px;height:28px;stroke:var(--malva-t);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.meta h3{font-size:1.18rem;font-weight:700}
+.meta .ver{margin-top:auto;font-size:.85rem;font-weight:700;color:var(--malva-t)}
+.meta.abierta{border-color:var(--malva)}
+.meta .detalle{display:none;padding:0 24px 24px}
+.meta.abierta .detalle{display:block}
+.meta.abierta .ver{display:none}
+.meta.abierta > button{min-height:0}
+.detalle dl{margin:0;display:grid;gap:12px}
+.detalle dt{font-size:.78rem;font-weight:700;color:var(--malva-t)}
+.detalle dd{margin:0;font-size:.95rem}
+.cita{margin-top:34px;font-size:.92rem;color:var(--gris);max-width:70ch}
+
+/* Riesgos (capítulo 2) */
+.riesgos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.giro{perspective:1200px;background:none;border:0;padding:0;cursor:pointer;min-height:250px;text-align:left;display:block}
+.giro .cara{display:block;position:relative;width:100%;height:100%;min-height:250px;transition:transform .6s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d}
+.giro[aria-pressed="true"] .cara{transform:rotateY(180deg)}
+.giro .lado{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--r-l);padding:24px;display:flex;flex-direction:column;gap:12px}
+.giro .frente{background:var(--noche-2);color:var(--blanco)}
+.giro .reverso{background:var(--blanco);color:var(--noche);transform:rotateY(180deg)}
+.giro .etq{font-size:.78rem;font-weight:700}
+.giro .frente .etq{color:var(--coral)}
+.giro .reverso .etq{color:var(--malva-t)}
+.giro .txt{font-size:1.06rem;font-weight:600;line-height:1.35}
+.giro .pista{margin-top:auto;font-size:.8rem;font-weight:600;opacity:.75}
+.puente{margin-top:28px;background:var(--coral);color:var(--noche);border-radius:var(--r-l);padding:26px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.puente p{margin:0;font-size:1.15rem;font-weight:700;max-width:46ch}
+
+/* Ruta (capítulo 3) */
+.mapa{position:relative;aspect-ratio:1000/290;margin:10px 0 70px}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mapa .base{fill:none;stroke:#D8C9BF;stroke-width:4;stroke-linecap:round;stroke-dasharray:1 12}
+.mapa .avance{fill:none;stroke:var(--malva);stroke-width:5;stroke-linecap:round;transition:stroke-dashoffset .7s ease}
+.estaciones{list-style:none;margin:0;padding:0}
+.est{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-26px);display:flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;cursor:pointer;width:136px;padding:0}
+.est .n{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.15rem;background:var(--blanco);border:2.5px solid var(--malva);color:var(--malva-t);transition:transform .25s,background .25s,color .25s;position:relative;box-shadow:0 6px 16px rgba(155,109,128,.18)}
+.est.hecha .n{background:var(--blush);border-color:var(--blush)}
+.est[aria-pressed="true"] .n{background:var(--malva);border-color:var(--malva);color:#fff;transform:scale(1.15)}
+.est .t{font-size:.8rem;font-weight:700;line-height:1.2;text-align:center;background:var(--marfil);padding:0 4px;border-radius:4px}
+.est .m{font-size:.74rem;color:var(--gris);font-weight:600;background:var(--marfil);padding:0 4px}
+.est .pres{position:absolute;top:-10px;left:50%;transform:translateX(-50%) translateY(-100%);background:var(--coral);color:var(--noche);font-size:.62rem;font-weight:800;padding:3px 7px;border-radius:999px;white-space:nowrap}
+.est:hover .n{transform:scale(1.08)}
+.est[aria-pressed="true"]:hover .n{transform:scale(1.15)}
+
+.tarjeta{background:var(--blanco);border-radius:var(--r-xl);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);overflow:hidden;box-shadow:0 24px 60px rgba(20,35,58,.08)}
+.tarjeta.sin-imagen{grid-template-columns:1fr}
+.tarjeta .ph{border-radius:0;min-height:100%}
+.tarjeta .ph::after{border-radius:18px}
+.tarjeta-cuerpo{padding:40px 40px 34px}
+.cuando{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.cuando span{font-size:.8rem;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--blush-2);color:var(--malva-t)}
+.cuando span.p{background:var(--coral);color:var(--noche)}
+.tarjeta h3{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;margin-bottom:16px}
+.al-cerrar{font-size:1.15rem;line-height:1.45;font-weight:500;margin-bottom:22px}
+.al-cerrar b{color:var(--malva-t)}
+.bloques{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:6px}
+.bloque{background:var(--marfil);border-radius:var(--r-s);padding:14px 16px}
+.bloque h4{font-size:.75rem;font-weight:800;color:var(--malva-t);margin-bottom:6px}
+.bloque p{margin:0;font-size:.92rem}
+.mas{display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--linea)}
+.mas.visible{display:block}
+.mas ul{margin:0 0 8px;padding-left:1.1em;font-size:.94rem}
+.mas li{margin-bottom:4px}
+.mas li::marker{color:var(--malva)}
+.lab{margin-top:14px;background:var(--noche);color:var(--blanco);border-radius:var(--r-s);padding:16px 18px}
+.lab h4{font-size:.78rem;color:var(--coral);font-weight:800;margin-bottom:4px}
+.lab strong{display:block;margin-bottom:6px}
+.lab p{margin:0;font-size:.9rem;color:#D5DAE2}
+.lab img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;margin-top:14px}
+.tarjeta-pie{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+.pasos{display:flex;gap:8px}
+.pasos button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--noche);background:none;cursor:pointer;display:grid;place-items:center}
+.pasos button[disabled]{opacity:.3;cursor:default}
+.pasos svg{width:18px;height:18px;stroke:var(--noche);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Acompañamiento (capítulo 8) */
+.persona{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.persona .ph{aspect-ratio:4/5}
+.persona-retrato{aspect-ratio:4/5;width:100%;object-fit:cover;border-radius:var(--r-xl);box-shadow:0 24px 60px rgba(20,35,58,.10)}
+.persona h3{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin-bottom:6px}
+.persona .rol{font-weight:700;color:var(--malva-t);margin-bottom:18px}
+.cifras{display:flex;gap:34px;flex-wrap:wrap;margin:22px 0}
+.cifras div b{display:block;font-size:2.4rem;font-weight:800;color:var(--malva);line-height:1}
+.cifras div span{font-size:.85rem;font-weight:600;color:var(--gris)}
+.perfil-intro{font-size:1.03rem}
+.perfil-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.perfil-bloque{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--r-s);padding:16px}
+.perfil-bloque h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--malva-t);margin:0 0 7px}
+.perfil-bloque p{font-size:.88rem;line-height:1.5;color:var(--gris);margin:0}
+.frase{font-size:1.15rem;font-weight:600;line-height:1.45;border-left:4px solid var(--coral);padding-left:18px;margin:22px 0;max-width:52ch}
+.refs p{font-size:.84rem;color:var(--gris);padding-left:1.4em;text-indent:-1.4em;margin-bottom:.5em}
+.refs h4{font-size:.9rem;margin:16px 0 8px}
+
+/* Siguiente paso (capítulo 9) */
+.cierre{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.cierre.sin-imagen{grid-template-columns:1fr}
+.cierre.sin-imagen h2{max-width:34ch}
+.cierre h2{font-size:clamp(1.7rem,3.2vw,2.5rem);max-width:24ch}
+.cierre .ph{aspect-ratio:3/2}
+.tres{list-style:none;margin:26px 0 30px;padding:0;display:grid;gap:12px;counter-reset:t}
+.tres li{counter-increment:t;display:flex;gap:14px;align-items:flex-start;background:var(--blanco);border-radius:var(--r-l);padding:16px 18px}
+.tres li::before{content:counter(t);width:34px;height:34px;border-radius:50%;background:var(--malva);color:#fff;font-weight:800;display:grid;place-items:center;flex:none}
+.tres b{display:block}
+.tres span{font-size:.92rem;color:var(--gris)}
+.condiciones{display:none;margin-top:10px;font-size:.9rem;color:var(--gris)}
+.condiciones.visible{display:block}
+.condiciones ul{padding-left:1.1em}
+.pie{background:var(--noche);color:#AEB7C4;padding:26px 0;font-size:.84rem}
+.pie .c{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.pie b{color:var(--blanco)}
+
+/* Responsivo */
+@media (max-width:980px){
+  .ciclo,.chequeo,.inversion,.persona,.cierre{grid-template-columns:minmax(0,1fr)}
+  .niveles{grid-template-columns:minmax(0,1fr)}
+  .metas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .meta,.meta:nth-child(4){grid-column:span 1}
+  .meta:nth-child(5){grid-column:span 2}
+  .riesgos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tarjeta{grid-template-columns:minmax(0,1fr)}
+  .tarjeta .ph{aspect-ratio:16/10;min-height:0}
+  .contador{position:static}
+  .linea-eval{grid-template-columns:minmax(0,1fr)}
+  .persona .ph{max-width:380px}
+}
+@media (max-width:720px){
+  .perfil-grid{grid-template-columns:1fr}
+  .fuentes{grid-template-columns:1fr}
+  .portada{padding-top:20px}
+  .portada .c{min-height:760px;align-items:flex-start;border-radius:0}
+  .portada .c::before{background:linear-gradient(180deg,rgba(245,241,236,.99) 0%,rgba(245,241,236,.94) 53%,rgba(245,241,236,.20) 76%,rgba(245,241,236,0) 100%)}
+  .portada .c > div{width:100%;padding:38px 24px}
+  .portada .hero-img{object-position:70% center;border-radius:0}
+  body{font-size:16px}
+  .cap{padding:72px 0}
+  .marca{display:flex}
+  .marca img{width:108px;height:36px}
+  .cap-actual{display:none}
+  .metas,.riesgos{grid-template-columns:minmax(0,1fr)}
+  .meta,.meta:nth-child(4),.meta:nth-child(5){grid-column:span 1}
+  .meta > button{min-height:0}
+  .giro,.giro .cara{min-height:200px}
+  .mapa{aspect-ratio:auto;margin:10px -24px 24px}
+  .mapa svg{display:none}
+  .estaciones{display:flex;gap:6px;overflow-x:auto;padding:30px 24px 10px;scroll-snap-type:x mandatory}
+  .est{position:relative;left:auto;top:auto;transform:none;flex:none;width:104px;scroll-snap-align:start}
+  .tarjeta-cuerpo{padding:26px 22px}
+  .bloques{grid-template-columns:minmax(0,1fr)}
+  .rueda .nodo{width:88px;height:88px;font-size:.7rem}
+  .rueda .centro{width:96px;font-size:.85rem}
+  .req.abierta .resp{grid-template-columns:minmax(0,1fr);padding-left:20px}
+  .indicadores ul{columns:1}
+  .titulo{font-size:clamp(2.8rem,14vw,3.8rem)}
+  .contador .grande{font-size:3.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .giro .cara{transition:none}
+  .mapa .avance,.est .n,.rueda .nodo{transition:none}
+}
+
+
+/* ===== Neos5 × NeuroWellness: añadidos ===== */
+:root{--neos:#2FD4EE}
+.marca-doble{display:flex;align-items:center;gap:12px;flex:none}
+.marca-neos{display:block;width:38px;height:38px;border-radius:10px;object-fit:cover}
+.marca-x{font-weight:600;color:var(--malva-t);font-size:.95rem}
+.boton.claro{background:var(--blush);color:var(--noche)}
+.boton.claro:hover{background:var(--coral)}
+.boton.peq{padding:9px 18px;font-size:.82rem}
+.btn-barra{margin-left:auto}
+.cap-actual{margin-left:0}
+.neos-pill{display:inline-flex;align-items:center;gap:8px}
+.neos-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--neos)}
+
+/* Pantalla del regalo */
+body.con-regalo{overflow:hidden}
+.regalo{position:fixed;inset:0;z-index:60;background:var(--noche);color:var(--blanco);overflow-y:auto;display:flex;transition:opacity .8s ease,transform .8s ease,visibility .8s}
+.regalo.abierto{opacity:0;transform:scale(1.04);visibility:hidden;pointer-events:none}
+.regalo .c{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center;padding-top:40px;padding-bottom:40px;min-height:100%}
+.regalo-logos{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.regalo-logos .neos{width:78px;height:78px;border-radius:20px;object-fit:cover;display:block}
+.regalo-logos .chip{background:var(--marfil);border-radius:16px;padding:6px 14px;display:flex;align-items:center}
+.regalo-logos .chip img{height:50px;width:auto;display:block}
+.regalo-logos .x{color:var(--blush);font-weight:600}
+.regalo .etq{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--blush);margin-bottom:18px}
+.regalo h1{font-size:clamp(2.2rem,4.3vw,3.6rem);font-weight:800;letter-spacing:-.035em;line-height:1;margin-bottom:22px}
+.regalo h1 span{display:block;color:var(--blush)}
+.regalo p.txt{font-size:clamp(1.05rem,1.7vw,1.25rem);line-height:1.5;color:#D5DAE2;max-width:34ch;margin-bottom:30px}
+.regalo .micro{margin:18px 0 0;font-size:.88rem;font-weight:600;color:var(--blush)}
+.regalo .foto{aspect-ratio:3/2;width:100%;height:auto;align-self:center;object-fit:cover;border-radius:var(--r-xl);display:block}
+.regalo .boton{padding:17px 32px;font-size:1.02rem}
+
+/* Portada: espacio de imagen */
+.portada .c > .hero-ph{position:absolute;inset:0;z-index:0;width:100%;border-radius:var(--r-xl);background:linear-gradient(90deg,rgba(245,241,236,.98) 0,rgba(245,241,236,.98) 39%,rgba(245,241,236,0) 78%),url(assets/01-portada.jpg) center/cover no-repeat}
+.portada .titulo{font-size:clamp(2.6rem,5.2vw,4.4rem)}
+.portada .c > div:first-child{padding:56px 56px 56px}
+.marca-doble .marca img{width:auto;height:46px}
+.portada .titulo span{white-space:normal}
+.portada .promesa{max-width:38ch}
+.portada .acciones{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+
+/* Tarjetas que giran (6) y metas (6) */
+.riesgos{grid-template-columns:repeat(3,minmax(0,1fr))}
+.giro,.giro .cara{min-height:230px}
+.metas .meta,.metas .meta:nth-child(4),.metas .meta:nth-child(5){grid-column:span 2}
+.meta .detalle dd + dt{margin-top:4px}
+.nota{margin-top:30px;font-size:.88rem;color:var(--gris);max-width:70ch}
+
+/* Cómo funciona: tarjetas con imagen cuadrada */
+.nivel .foto{aspect-ratio:1/1;width:100%;object-fit:cover;display:block}
+
+/* Ruta */
+.entre{margin-top:26px;text-align:center;font-weight:600;color:var(--malva-t);font-size:.95rem}
+.tarjeta .foto{width:100%;height:100%;min-height:320px;object-fit:cover;display:block;border-radius:0}
+.pistas{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pistas span{font-size:.78rem;font-weight:700;border:1.5px dashed var(--malva);color:var(--malva-t);border-radius:999px;padding:5px 12px}
+
+/* Regalo y compromiso */
+.valor-regalo{display:inline-flex;flex-direction:column;gap:2px;background:rgba(255,253,251,.06);border:1px solid rgba(233,200,200,.35);border-radius:var(--r-l);padding:18px 24px;margin:0 0 30px}
+.valor-regalo small{font-size:.8rem;font-weight:700;color:var(--blush)}
+.valor-regalo b{font-size:2.3rem;font-weight:800;line-height:1.05;color:var(--blanco)}
+.valor-regalo span{font-weight:700;color:var(--neos)}
+.comprom{list-style:none;margin:0 0 6px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:k}
+.comprom li{counter-increment:k;background:rgba(255,253,251,.06);border:1px solid rgba(233,200,200,.3);border-radius:var(--r-l);padding:24px;display:flex;flex-direction:column;gap:14px}
+.comprom li::before{content:counter(k);width:38px;height:38px;border-radius:50%;background:var(--blush);color:var(--noche);font-weight:800;display:grid;place-items:center}
+.comprom b{font-size:1.05rem;display:block;margin-bottom:4px}
+.comprom span{font-size:.92rem;color:#C6CDD8}
+
+/* Inscripción */
+.inscripcion{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.inscripcion h2{max-width:20ch}
+.cuenta{display:flex;gap:10px;margin:6px 0 22px}
+.cuenta div{flex:1;background:var(--blanco);border-radius:var(--r-l);padding:14px 8px;text-align:center}
+.cuenta b{display:block;font-size:2.1rem;font-weight:800;color:var(--malva);line-height:1;font-variant-numeric:tabular-nums}
+.cuenta span{font-size:.72rem;font-weight:700;color:var(--gris)}
+.aviso-cupos{display:flex;gap:12px;align-items:center;background:var(--coral);color:var(--noche);border-radius:var(--r-l);padding:14px 18px;font-weight:700;margin-bottom:26px}
+.faq details{background:var(--blanco);border-radius:var(--r-l);margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;font-size:.95rem;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:9px;height:9px;border-right:2.5px solid var(--noche);border-bottom:2.5px solid var(--noche);transform:rotate(45deg);transition:transform .2s;flex:none}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq details p{padding:0 20px 18px;margin:0;font-size:.93rem;color:var(--gris)}
+.form{background:var(--blanco);border-radius:var(--r-xl);padding:34px;box-shadow:0 24px 60px rgba(20,35,58,.08)}
+.form h3{font-size:1.5rem;font-weight:800;margin-bottom:6px}
+.form .sub{color:var(--gris);font-size:.92rem;margin-bottom:22px}
+.campo{margin-bottom:18px;border:0;padding:0;min-width:0}
+.campo > label,.campo > legend{display:block;font-size:.84rem;font-weight:700;margin-bottom:7px;padding:0}
+.campo .opc{font-weight:600;color:var(--gris)}
+.campo input[type=text],.campo input[type=email],.campo input[type=tel],.campo textarea{width:100%;border:1.5px solid var(--linea);border-radius:14px;padding:13px 15px;font:inherit;font-size:.95rem;background:var(--marfil);color:var(--noche)}
+.campo textarea{min-height:96px;resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--malva);box-shadow:0 0 0 3px rgba(155,109,128,.2)}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.opciones{display:flex;flex-wrap:wrap;gap:8px}
+.opcion{position:relative}
+.opcion input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.opcion span{display:inline-block;border:1.5px solid var(--linea);border-radius:999px;padding:9px 16px;font-size:.88rem;font-weight:600;background:var(--marfil);cursor:pointer}
+.opcion input:checked + span{background:var(--noche);border-color:var(--noche);color:var(--blanco)}
+.opcion input:focus-visible + span{outline:3px solid var(--malva-t);outline-offset:2px}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:.88rem;line-height:1.45;margin-bottom:14px;color:var(--noche)}
+.chk input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--malva-t)}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.estado{margin-top:16px;font-weight:600;font-size:.93rem;border-radius:14px;padding:0}
+.estado.ok{background:var(--blush-2);padding:18px 20px;border-left:4px solid var(--malva)}
+.estado.mal{background:#FBE9E6;padding:14px 18px;border-left:4px solid var(--coral-t);color:#7A2E24}
+.form .boton[disabled]{opacity:.55;cursor:default}
+.legal{font-size:.78rem;color:var(--gris);margin-top:14px}
+.cierre-final{margin-top:60px;text-align:center}
+.cierre-final h3{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;margin-bottom:20px}
+.pie .logos{display:flex;align-items:center;gap:10px}
+.pie .logos img{height:28px;width:28px;border-radius:7px;object-fit:cover}
+
+
+/* ===== Ajustes v2 ===== */
+.barra{background:#04113D;backdrop-filter:none;border-bottom:0}
+.barra .c{height:70px}
+.barra .cap-actual{color:#B9C3E4}
+.barra .btn-indice{color:#fff;border-color:rgba(255,255,255,.4);background:transparent}
+.barra .btn-indice:hover{background:rgba(255,255,255,.1)}
+.barra .boton{background:var(--blush);color:#04113D}
+.barra .progreso{background:rgba(255,255,255,.12)}
+.marca-doble{gap:18px}
+.marca-doble .marca img{width:auto;height:40px}
+.marca-doble .marca-neos{width:auto;height:58px;border-radius:0}
+.marca-sep{width:1px;height:26px;background:rgba(255,255,255,.3)}
+.regalo{background:#04113D}
+.regalo-logos{gap:20px}
+.regalo-logos .neos{width:auto;height:110px;border-radius:0}
+.regalo-logos .nw{height:64px;width:auto;display:block}
+.regalo-logos .sep{width:1px;height:56px;background:rgba(255,255,255,.3)}
+.datos{font-size:.98rem;font-weight:600;color:var(--gris);margin:0 0 30px;max-width:46ch}
+.datos b{color:var(--noche)}
+.puente.plano{background:none;border-radius:0;padding:26px 0 0;border-top:1px solid var(--linea);margin-top:34px}
+.oscuro .puente.plano{border-top-color:rgba(233,200,200,.3);color:var(--blanco)}
+.oscuro .puente.plano .boton{background:var(--blush);color:var(--noche)}
+.frases{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--linea)}
+.frases li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:10px 56px;padding:24px 0;border-bottom:1px solid var(--linea);align-items:baseline}
+.frases q{quotes:"«" "»";font-size:clamp(1.2rem,2.3vw,1.7rem);font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.frases p{margin:0;color:var(--gris);font-size:1rem}
+.frases p::before{content:"→ ";color:var(--malva-t);font-weight:800}
+.cuatro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;margin-top:34px}
+.cuatro > div{border-top:2px solid var(--malva);padding:18px 0 32px}
+.cuatro h3{font-size:1.3rem;font-weight:800;margin-bottom:8px}
+.cuatro p{margin:0;color:var(--gris)}
+.nivel{background:none;border:0;border-radius:0;overflow:visible}
+.nivel .foto{border-radius:var(--r-l)}
+.nivel-cuerpo{padding:18px 0 0}
+.linea-t{margin:0 0 14px;font-size:1.05rem;line-height:1.5}
+.linea-t b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--malva-t);margin-bottom:3px}
+.est .m.h{margin-top:-4px;font-weight:500}
+.persona{grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:44px}
+.persona-retrato{max-width:280px;height:auto;aspect-ratio:4/5;align-self:center}
+.cifras{margin:16px 0}
+.cifras div{display:flex;align-items:center;gap:16px}
+.cifras div span{max-width:30ch;line-height:1.35}
+.neos-ico{width:auto;height:64px;display:block;margin-bottom:18px;border-radius:14px}
+.valor-regalo{background:none;border:0;border-left:3px solid var(--blush);border-radius:0;padding:2px 0 2px 20px;margin:0 0 28px}
+.valor-regalo b{text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--coral);color:#C6CDD8}
+.valor-regalo span{font-size:1.3rem}
+.comprom{gap:28px}
+.comprom li{background:none;border:0;border-top:1px solid rgba(233,200,200,.3);border-radius:0;padding:18px 0 0;gap:10px}
+.comprom li::before{width:30px;height:30px;font-size:.85rem}
+.cuenta div{background:none;padding:0;text-align:left}
+.cuenta{gap:28px}
+.cuenta b{font-size:2.4rem}
+.aviso-cupos{background:none;padding:0;border-radius:0;color:var(--malva-t)}
+.aviso-cupos::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--coral);flex:none}
+.faq details{background:none;border-bottom:1px solid var(--linea);border-radius:0;margin:0}
+.cierre-final .neos-ico{margin:0 auto 18px}
+@media (max-width:720px){
+  .frases li{grid-template-columns:minmax(0,1fr)}
+  .cuatro{grid-template-columns:minmax(0,1fr)}
+  .persona{grid-template-columns:minmax(0,1fr)}
+  .marca-doble{gap:12px}
+  .marca-doble .marca img{height:30px}
+  .marca-doble .marca-neos{height:46px}
+  .regalo-logos .neos{height:84px}.regalo-logos .nw{height:46px}
+}
+
+
+/* Pantalla 1 navideña */
+.regalo{overflow:hidden}
+.regalo::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 62%,rgba(217,154,143,.22),rgba(217,154,143,0) 70%),radial-gradient(40% 50% at 12% 100%,rgba(47,212,238,.10),rgba(47,212,238,0) 70%);pointer-events:none}
+.regalo .c{position:relative;z-index:2}
+.regalo .luces{position:absolute;top:0;left:0;right:0;z-index:3;pointer-events:none;filter:drop-shadow(0 0 6px rgba(233,200,200,.55));animation:titilar 3.4s ease-in-out infinite}
+.nieve{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.nieve i{position:absolute;top:-10px;border-radius:50%;background:rgba(255,253,251,.75);animation:caer linear infinite}
+@keyframes caer{to{transform:translate3d(var(--dx,20px),110vh,0)}}
+@keyframes titilar{50%{opacity:.72}}
+.regalo .boton .ico-regalo{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.regalo .boton{display:inline-flex;align-items:center;gap:10px}
+@media (prefers-reduced-motion:reduce){.regalo .luces,.nieve i{animation:none}.nieve{display:none}}
+/* Móvil: tarjetas de cómo funciona en fila */
+@media (max-width:720px){
+  .nivel{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start}
+  .nivel .foto{border-radius:var(--r-s);width:112px;height:112px;align-self:start}
+  .nivel-cuerpo{padding:0}
+  .nivel h3{font-size:1.05rem;margin-bottom:6px}
+  .niveles{gap:26px}
+}
+
+@media (max-width:980px){
+  .regalo .c{grid-template-columns:minmax(0,1fr);gap:34px}
+  .inscripcion{grid-template-columns:minmax(0,1fr)}
+  .comprom{grid-template-columns:minmax(0,1fr)}
+  .riesgos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metas .meta,.metas .meta:nth-child(4),.metas .meta:nth-child(5){grid-column:span 1}
+}
+@media (max-width:720px){
+  .portada .c{flex-direction:column;align-items:stretch;min-height:0}
+  .portada .c > div{width:100%}
+  .portada .c > div:first-child{padding:36px 24px 20px}
+  .portada .c > .hero-ph{position:relative;inset:auto;aspect-ratio:3/2;min-height:240px;margin-top:8px;background:url(assets/01-portada.jpg) 70% center/cover no-repeat}
+  .riesgos{grid-template-columns:minmax(0,1fr)}
+  .btn-barra{display:none}
+  .fila{grid-template-columns:minmax(0,1fr)}
+  .form{padding:24px 20px}
+  .tarjeta .foto{min-height:0;height:auto;aspect-ratio:4/3}
+  .metas{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.regalo{transition:none}}
+</style>
+</head>
+<body class="con-regalo">
+
+<!-- ===== PANTALLA 1 · EL REGALO ===== -->
+<div class="regalo" id="regalo" role="dialog" aria-modal="true" aria-labelledby="regalo-titulo">
+  <svg class="luces" aria-hidden="true" width="100%" height="64"><defs><pattern id="pl" width="180" height="64" patternUnits="userSpaceOnUse"><path d="M0,8 Q90,44 180,8" fill="none" stroke="#7E5467" stroke-width="1.8"/><g><line x1="25.2" y1="16.7" x2="25.2" y2="21.7" stroke="#7E5467" stroke-width="1.5"/><circle cx="25.2" cy="27.7" r="6" fill="#E9C8C8"/></g><g><line x1="68.4" y1="25.0" x2="68.4" y2="30.0" stroke="#7E5467" stroke-width="1.5"/><circle cx="68.4" cy="36.0" r="6" fill="#D99A8F"/></g><g><line x1="111.6" y1="25.0" x2="111.6" y2="30.0" stroke="#7E5467" stroke-width="1.5"/><circle cx="111.6" cy="36.0" r="6" fill="#2FD4EE"/></g><g><line x1="154.8" y1="16.7" x2="154.8" y2="21.7" stroke="#7E5467" stroke-width="1.5"/><circle cx="154.8" cy="27.7" r="6" fill="#F3E1DF"/></g></pattern></defs><rect width="100%" height="64" fill="url(#pl)"/></svg>
+  <div class="nieve" id="nieve" aria-hidden="true"></div>
+  <div class="c">
+    <div>
+      <div class="regalo-logos">
+        <img class="neos" src="assets/logo-neos5-recorte.jpg" alt="Neos5">
+        <span class="sep" aria-hidden="true"></span>
+        <img class="nw" src="assets/Logo-NeuroWellness_Blanco.png" alt="NeuroWellness Learning">
+      </div>
+      <span class="etq">NAVIDAD 2026</span>
+      <h1 id="regalo-titulo">Desde Neos5<span>tenemos un regalo para ti</span></h1>
+      <p class="txt">Un regalo para cerrar este año desde la gratitud y la responsabilidad, y empezar el 2027 que sueñas: conectada contigo, con tu propósito y con tus metas.</p>
+      <button class="boton claro" id="abrir-regalo" type="button"><svg class="ico-regalo" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11.5" rx="1.5"/><rect x="2.5" y="6.5" width="19" height="3.5" rx="1"/><path d="M12 6.5v14M12 6.5C10 3 6.5 3.5 7 5.5c.5 1.6 3.2 1 5 1zM12 6.5c2-3.500 5.500-3 5-1-.5 1.600-3.200 1-5 1z"/></svg>Abrir mi regalo</button>
+      <p class="micro">Cupos limitados · Inscripción hasta el 8 de diciembre</p>
+    </div>
+    <img class="foto" src="assets/00-regalo.jpg" width="1536" height="1024" alt="Tres cajas de regalo con lazos, una rama de pino y una flor de loto frente a una ventana de noche">
+  </div>
+</div>
+
+<!-- ===== PANTALLA 2 · LA LANDING ===== -->
+<div class="barra">
+  <div class="c">
+    <div class="marca-doble">
+      <img class="marca-neos" src="assets/logo-neos5-recorte.jpg" alt="Neos5">
+      <span class="marca-sep" aria-hidden="true"></span>
+      <a class="marca" href="#inicio" aria-label="NeuroWellness Learning, volver al inicio"><img src="assets/Logo-NeuroWellness_Blanco.png" alt="NeuroWellness Learning"></a>
+    </div>
+    <span class="cap-actual" id="cap-actual" aria-live="polite">Portada</span>
+    <a class="boton peq btn-barra" href="#inscripcion">Quiero mi cupo</a>
+    <button class="btn-indice" id="btn-indice" type="button" aria-expanded="false" aria-controls="indice">Índice</button>
+  </div>
+  <div class="progreso" aria-hidden="true"><span id="progreso"></span></div>
+</div>
+
+<div class="indice" id="indice">
+  <nav aria-label="Índice de la página"><ol id="lista-indice"></ol></nav>
+</div>
+
+<header class="portada" id="inicio" data-cap="Portada">
+  <div class="c">
+    <div>
+      <span class="para neos-pill">Regalo de Navidad de Neos5</span>
+      <h1 class="titulo"><span>Ten el 2027</span><span>que sueñas</span></h1>
+      <p class="lema">Cuatro talleres prácticos en vivo para cerrar este año desde la gratitud y la responsabilidad, y empezar el próximo conectada contigo, con tu propósito y tus metas.</p>
+      <p class="promesa">Imagina llegar a enero con metas claras y conectadas con tu propósito, conciencia sobre tus miedos y un plan para superarlos, aunque hoy sientas que no tienes tiempo.</p>
+      <p class="datos"><b>Sin costo para ti.</b> Cupos limitados. Inscripción hasta el 8 de diciembre.</p>
+      <div class="acciones">
+        <a class="boton" href="#inscripcion">Quiero mi cupo</a>
+        <a class="enlace" href="#familiar">Empezar el recorrido</a>
+      </div>
+    </div>
+    <div class="hero-ph" role="img" aria-label="Mujer junto a un ventanal al atardecer, con una taza y una agenda, mirando hacia adelante"></div>
+  </div>
+</header>
+
+<main>
+
+<!-- 2 · NECESIDAD -->
+<section class="cap suave" id="familiar" data-cap="¿Te suena familiar?">
+  <div class="c">
+    <div class="cap-num">2 de 8</div>
+    <h2>¿Cuántas veces has dicho «este año sí»?</h2>
+    <p class="bajada">Si te reconoces en alguna de estas frases, este regalo es para ti.</p>
+    <ul class="frases">
+      <li><q>Siento que no tengo tiempo para mí. Siempre hay alguien o algo primero.</q><p>Te pondrás en tu propia agenda, con un plan realista para tu día a día.</p></li>
+      <li><q>Empiezo el año con buen pie y a mitad de año lo abandono.</q><p>Un sistema simple para los días con ganas y para los días sin ellas.</p></li>
+      <li><q>Siento que no soy suficiente y que en cualquier momento se van a dar cuenta.</q><p>Distinguirás esa voz de lo que de verdad sabes y has logrado.</p></li>
+      <li><q>Tengo miedo de intentarlo y que no salga.</q><p>Le pondrás nombre a ese miedo y lo trabajarás con un ejercicio concreto.</p></li>
+      <li><q>A mi edad, ¿será que todavía puedo?</q><p>Partirás de todo lo que ya has construido, no de cero.</p></li>
+      <li><q>Sé lo que quiero, pero lo dejo para mañana.</q><p>Entenderás qué hay detrás de postergar y cómo hacer fácil el primer paso.</p></li>
+    </ul>
+    <div class="puente plano">
+      <p>Eso es lo que vamos a trabajar, paso a paso, en cuatro talleres.</p>
+      <a class="boton" href="#llevaras">Ver lo que lograrás</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · LO QUE TE LLEVARÁS -->
+<section class="cap" id="llevaras" data-cap="Lo que lograrás">
+  <div class="c">
+    <div class="cap-num">3 de 8</div>
+    <h2>Cierras el año con orgullo y empiezas el siguiente con rumbo</h2>
+    <p class="bajada">Cuatro talleres para que llegues a enero conectada contigo, con tu propósito y con tus metas.</p>
+    <div class="cuatro">
+      <div><h3>Cerrarás tu año desde la gratitud</h3><p>Reconocerás todo lo que lograste, aunque hoy no lo sientas, y te harás cargo de lo que viene. Saldrás con tu balance por escrito.</p></div>
+      <div><h3>Aprenderás a crear metas que sí puedes cumplir</h3><p>Pasarás de tener muchas ideas a tener metas claras, conectadas con tu propósito y posibles de cumplir a lo largo del año.</p></div>
+      <div><h3>Dejarás de frenarte</h3><p>Tendrás conciencia de tus miedos y de esa voz que dice «no soy suficiente», y un plan para superarlos.</p></div>
+      <div><h3>Empezarás enero con rumbo</h3><p>Tendrás un sistema semanal sencillo para mantenerte en acción, también los días sin ganas.</p></div>
+    </div>
+    <p class="nota">Este programa es formativo y no sustituye la atención psicológica o médica profesional.</p>
+  </div>
+</section>
+
+<!-- 4 · CÓMO FUNCIONA -->
+<section class="cap suave" id="como" data-cap="Cómo funciona">
+  <div class="c">
+    <div class="cap-num">4 de 8</div>
+    <h2>Aprendes, practicas y avanzas acompañada</h2>
+    <p class="bajada">Un regalo de Neos5, con el acompañamiento de NeuroWellness Learning.</p>
+    <div class="niveles">
+      <article class="nivel">
+        <img class="foto" src="assets/02-encuentros.jpg" width="1254" height="1254" alt="Cuatro mujeres en las ventanas de un mismo edificio luminoso, cada una en su casa">
+        <div class="nivel-cuerpo">
+          <h3>Talleres prácticos en vivo</h3>
+          <p>Dos en diciembre y dos en enero. Trabajas en lo que quieres y en lo que vas descubriendo, con ejercicios para aplicar en el momento.</p>
+        </div>
+      </article>
+      <article class="nivel">
+        <img class="foto" src="assets/03-practica.jpg" width="1254" height="1254" alt="Manos escribiendo en una libreta junto a una taza y una planta">
+        <div class="nivel-cuerpo">
+          <h3>Mediciones y práctica individual</h3>
+          <p>Mediciones para saber desde dónde partes y cómo avanzas, y práctica breve entre talleres.</p>
+        </div>
+      </article>
+      <article class="nivel">
+        <img class="foto" src="assets/04-comunidad.jpg" width="1254" height="1254" alt="Cuatro mujeres abrazadas y riendo, unidas por una misma cuerda coral">
+        <div class="nivel-cuerpo">
+          <h3>Acompañamiento cercano</h3>
+          <p>Una comunidad en WhatsApp donde compartes avances y dudas, sin juicio. No avanzas sola.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · RUTA -->
+<section class="cap" id="ruta" data-cap="La ruta">
+  <div class="c">
+    <div class="cap-num">5 de 8</div>
+    <h2>Cuatro talleres, un mismo camino</h2>
+    <p class="bajada">Selecciona cada taller para ver qué trabajaremos y qué te llevas. Los horarios son hora de Colombia.</p>
+    <div class="mapa" id="mapa">
+      <svg viewBox="0 0 1000 290" preserveAspectRatio="none" aria-hidden="true">
+        <path id="trazo-base" class="base" d="M120,170 C230,170 250,90 370,90 C490,90 510,190 630,190 C750,190 770,100 880,100"/>
+        <path id="trazo-avance" class="avance" d="M120,170 C230,170 250,90 370,90 C490,90 510,190 630,190 C750,190 770,100 880,100"/>
+      </svg>
+      <ol class="estaciones" id="estaciones"></ol>
+    </div>
+    <article class="tarjeta" id="tarjeta-ruta" aria-live="polite"></article>
+    <div class="pasos" style="justify-content:center;margin-top:22px;display:flex">
+      <button type="button" id="ant" aria-label="Taller anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button type="button" id="sig" aria-label="Taller siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <p class="entre">Entre un taller y otro: prácticas breves y la comunidad, para que el ritmo no se pierda en las fiestas.</p>
+  </div>
+</section>
+
+<!-- 6 · QUIÉN TE ACOMPAÑA -->
+<section class="cap suave" id="equipo" data-cap="Quién te acompaña">
+  <div class="c">
+    <div class="cap-num">6 de 8</div>
+    <div class="persona">
+      <img class="persona-retrato" src="assets/maria-alejandra-urdaneta-editorial.jpg" alt="Retrato ilustrado de María Alejandra Urdaneta" width="880" height="1100">
+      <div>
+        <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:6px">María Alejandra Urdaneta</h2>
+        <p class="rol">Neuropsicoeducadora, consultora empresarial y coach ontológica</p>
+        <div class="cifras"><div><b>16</b><span>años formando a personas y equipos para que se desarrollen personal y profesionalmente</span></div></div>
+        <p class="perfil-intro">Diseña y facilita experiencias de aprendizaje que convierten el conocimiento en acción, con neurociencia, psicología positiva, enfoques de la terapia cognitivo-conductual y coaching ontológico.</p>
+        <p class="frase">Una formación solo conceptual aumenta el vocabulario sin cambiar la conducta. Este programa une comprensión, práctica y acompañamiento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · EL REGALO Y EL COMPROMISO -->
+<section class="cap oscuro" id="compromiso" data-cap="El regalo y el compromiso">
+  <div class="c">
+    <div class="cap-num">7 de 8</div>
+    <img class="neos-ico" src="assets/logo-neos5.jpg" alt="Neos5">
+    <h2>Un regalo de Neos5. Tu parte es el compromiso.</h2>
+    <p class="bajada">Neos5 te regala este programa por Navidad. Solo te pedimos que te comprometas contigo.</p>
+    <div class="valor-regalo"><small>Valor del programa por persona</small><b>297 €</b><span>Para ti, sin costo</span></div>
+    <ul class="comprom">
+      <li><div><b>Asistir a los cuatro talleres</b><span>En vivo, para practicar y avanzar juntas.</span></div></li>
+      <li><div><b>Hacer las prácticas entre sesiones</b><span>Breves y pensadas para tus días reales.</span></div></li>
+      <li><div><b>Participar en la comunidad</b><span>Compartir tus avances también acompaña a otras.</span></div></li>
+    </ul>
+    <div class="puente plano">
+      <p>Los cupos son limitados. Inscríbete solo si puedes comprometerte.</p>
+      <a class="boton" href="#inscripcion">Quiero mi cupo</a>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · INSCRIPCIÓN -->
+<section class="cap" id="inscripcion" data-cap="Reserva tu cupo">
+  <div class="c">
+    <div class="cap-num">8 de 8</div>
+    <div class="inscripcion">
+      <div>
+        <h2 id="titulo-cupos">Reserva tu cupo antes del 8 de diciembre</h2>
+        <div class="cuenta" id="cuenta" aria-label="Tiempo que queda para inscribirte">
+          <div><b id="c-d">0</b><span>días</span></div><div><b id="c-h">0</b><span>horas</span></div><div><b id="c-m">0</b><span>minutos</span></div>
+        </div>
+        <div class="aviso-cupos" id="aviso-cupos">Cupos limitados</div>
+        <div class="faq">
+          <h3 style="font-size:1.1rem;margin-bottom:12px">Preguntas frecuentes</h3>
+          <details><summary>¿Tiene costo?</summary><p>No. Tiene un valor de 297 € por persona y Neos5 te lo regala por Navidad. Solo te pedimos compromiso.</p></details>
+          <details><summary>¿Quedan grabados los talleres?</summary><p>Lo confirmaremos al enviarte el acceso. Te recomendamos asistir en vivo para practicar.</p></details>
+          <details><summary>¿Qué pasa si no puedo asistir a uno?</summary><p>Escríbenos por la comunidad y te indicaremos cómo ponerte al día.</p></details>
+          <details><summary>¿Es terapia?</summary><p>No. Es un programa de formación y desarrollo personal, y no sustituye la atención psicológica o médica profesional.</p></details>
+          <details><summary>¿Cómo entro a la comunidad?</summary><p>Cuando confirmemos tu inscripción te enviaremos el acceso al grupo de WhatsApp.</p></details>
+        </div>
+      </div>
+      <form class="form" id="form" novalidate>
+        <h3>Reserva tu cupo en el regalo de Neos5</h3>
+        <p class="sub">Completa el formulario antes del 8 de diciembre. Los cupos son limitados.</p>
+        <div class="campo"><label for="f-nombre">Nombre y apellido</label><input type="text" id="f-nombre" name="nombre" autocomplete="name" required></div>
+        <div class="fila">
+          <div class="campo"><label for="f-email">Correo electrónico</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
+          <div class="campo"><label for="f-wa">WhatsApp, con código de país</label><input type="tel" id="f-wa" name="whatsapp" autocomplete="tel" placeholder="+57 300 000 0000" required></div>
+        </div>
+        <div class="fila">
+          <div class="campo"><label for="f-pais">País</label><input type="text" id="f-pais" name="pais" autocomplete="country-name" required></div>
+          <div class="campo"><label for="f-ciudad">Ciudad</label><input type="text" id="f-ciudad" name="ciudad" autocomplete="address-level2" required></div>
+        </div>
+        <fieldset class="campo"><legend>¿Formas parte de la comunidad de Neos5?</legend>
+          <div class="opciones">
+            <label class="opcion"><input type="radio" name="comunidad" value="Sí" required><span>Sí</span></label>
+            <label class="opcion"><input type="radio" name="comunidad" value="No"><span>Todavía no</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="campo"><legend>¿Qué te gustaría trabajar? <span class="opc">(puedes elegir varias)</span></legend>
+          <div class="opciones">
+            <label class="opcion"><input type="checkbox" name="temas" value="Foco y prioridades"><span>Foco y prioridades</span></label>
+            <label class="opcion"><input type="checkbox" name="temas" value="Miedos e inseguridades"><span>Miedos e inseguridades</span></label>
+            <label class="opcion"><input type="checkbox" name="temas" value="Procrastinación"><span>Procrastinación</span></label>
+            <label class="opcion"><input type="checkbox" name="temas" value="Constancia"><span>Constancia</span></label>
+          </div>
+        </fieldset>
+        <div class="campo"><label for="f-meta">¿Qué te gustaría lograr en 2027? <span class="opc">(opcional)</span></label><textarea id="f-meta" name="meta2027"></textarea></div>
+        <label class="chk"><input type="checkbox" name="compromiso" required><span>Me comprometo a asistir a los talleres, hacer las prácticas y participar en la comunidad.</span></label>
+        <label class="chk"><input type="checkbox" name="privacidad" required><span>Acepto que usen mis datos para gestionar mi inscripción y comunicarse conmigo sobre el programa.</span></label>
+        <div class="trampa" aria-hidden="true"><label>No completar este campo<input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+        <button class="boton" type="submit" id="enviar">Quiero mi cupo</button>
+        <div class="estado" id="estado" role="status" aria-live="polite"></div>
+        <p class="legal">Tus datos se usarán solo para esta inscripción.</p>
+      </form>
+    </div>
+    <div class="cierre-final">
+      <img class="neos-ico" src="assets/logo-neos5.jpg" alt="Neos5">
+      <h3>Tu 2027 empieza ahora</h3>
+      <a class="boton" href="#inscripcion" onclick="document.getElementById('f-nombre').focus({preventScroll:true})">Quiero mi cupo</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="c">
+    <div class="logos"><img src="assets/logo-neos5.jpg" alt="Neos5"><span><b>Regalo de Neos5</b> · NeuroWellness Learning</span></div>
+    <span>Diciembre 2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ===== CONFIGURACIÓN (editar aquí) ===== */
+var CONFIG = {
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycbxNNVF7ap3ZyxyS9uFRBxDKYFkypP-gUeY6TinNI-p7SyK188WT9pBWa0EGWy3j7day/exec",                     // URL de la app web de Apps Script (termina en /exec)
+  cierre: "2026-12-08T23:59:59-05:00",      // cierre de inscripciones, hora de Colombia
+  cupos: null                               // número de cupos, o null para mostrar "Cupos limitados"
+};
+
+/* ===== Pantalla del regalo ===== */
+(function(){
+  var n=document.getElementById("nieve"); if(!n||reduce) return;
+  var cant=matchMedia("(max-width:720px)").matches?22:38;
+  for(var i=0;i<cant;i++){
+    var p=document.createElement("i"), t=2+Math.random()*4;
+    p.style.left=(Math.random()*100)+"%"; p.style.width=p.style.height=t+"px";
+    p.style.opacity=.35+Math.random()*.55;
+    p.style.setProperty("--dx",(Math.random()*80-40)+"px");
+    p.style.animationDuration=(9+Math.random()*10)+"s"; p.style.animationDelay=(-Math.random()*18)+"s";
+    n.appendChild(p);
+  }
+})();
+var regalo=document.getElementById("regalo");
+function abrirRegalo(){
+  regalo.classList.add("abierto");
+  document.body.classList.remove("con-regalo");
+  setTimeout(function(){regalo.style.display="none";}, reduce?0:850);
+  window.scrollTo(0,0);
+}
+document.getElementById("abrir-regalo").addEventListener("click",abrirRegalo);
+if(location.hash && location.hash.length>1){ regalo.style.display="none"; document.body.classList.remove("con-regalo"); }
+
+/* ===== Índice y progreso ===== */
+var secciones=[].slice.call(document.querySelectorAll("[data-cap]"));
+var lista=document.getElementById("lista-indice");
+secciones.forEach(function(s){
+  var li=document.createElement("li"); var a=document.createElement("a");
+  a.href="#"+s.id; a.textContent=s.getAttribute("data-cap");
+  a.addEventListener("click",function(){cerrarIndice();});
+  li.appendChild(a); lista.appendChild(li);
+});
+var indice=document.getElementById("indice"), btnInd=document.getElementById("btn-indice");
+function cerrarIndice(){indice.classList.remove("abierto");btnInd.setAttribute("aria-expanded","false");}
+btnInd.addEventListener("click",function(){var ab=indice.classList.toggle("abierto");btnInd.setAttribute("aria-expanded",ab);});
+indice.addEventListener("click",function(e){if(e.target===indice)cerrarIndice();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")cerrarIndice();});
+var prog=document.getElementById("progreso"), capAct=document.getElementById("cap-actual");
+function alScroll(){
+  var h=document.documentElement; var max=h.scrollHeight-h.clientHeight;
+  prog.style.width=(max>0?Math.min(100,h.scrollTop/max*100):0)+"%";
+  var actual=secciones[0];
+  secciones.forEach(function(s){ if(s.getBoundingClientRect().top<=140) actual=s; });
+  capAct.textContent=actual.getAttribute("data-cap");
+  [].forEach.call(lista.querySelectorAll("a"),function(a){a.classList.toggle("activo",a.getAttribute("href")==="#"+actual.id);});
+}
+addEventListener("scroll",alScroll,{passive:true}); addEventListener("resize",alScroll); alScroll();
+
+/* ===== 5 · Ruta ===== */
+var encuentros=[
+  {n:1,t:"Foco",corto:"12 dic",h:"9:30 a. m.",fecha:"Sábado 12 de diciembre",hora:"9:30 a 11:00 a. m.",antes:"Antes de empezar: rueda de la vida",
+   trabajamos:"Tu balance del año, lo que de verdad quieres y cómo convertirlo en metas conectadas con tu propósito.",
+   llevas:"Tus metas para 2027, claras y alineadas con tu propósito, y una primera acción para esta semana.",
+   img:"assets/05-ruta-foco.jpg",esc:"Una mujer camina por un sendero iluminado hacia el atardecer"},
+  {n:2,t:"Miedos",corto:"19 dic",h:"9:30 a. m.",fecha:"Sábado 19 de diciembre",hora:"9:30 a 11:00 a. m.",
+   trabajamos:"Tus miedos con nombre y la voz del «no soy suficiente»: de dónde vienen y cómo atravesarlos.",
+   llevas:"Más confianza para dar el paso y un plan para atravesar tu miedo, también en diciembre.",
+   img:"assets/06-ruta-miedos.jpg",esc:"Una mujer cruza un río sobre un puente de papeles translúcidos"},
+  {n:3,t:"Procrastinación",corto:"12 ene",h:"6:30 p. m.",fecha:"Martes 12 de enero",hora:"6:30 a 8:00 p. m.",
+   trabajamos:"Por qué postergas y cómo hacer fácil el primer paso, incluso cuando no tienes ganas.",
+   llevas:"Una forma de avanzar aunque no tengas ganas ni tiempo: una versión mínima de cada hábito.",
+   img:"assets/07-ruta-procrastinacion.jpg",esc:"Una mujer deja el móvil sobre la mesa y escribe en su cuaderno"},
+  {n:4,t:"Acción constante",corto:"19 ene",h:"6:30 p. m.",fecha:"Martes 19 de enero",hora:"6:30 a 8:00 p. m.",
+   trabajamos:"Cómo bajar tus metas del año a un plan semanal y seguir en acción cuando un día no sale como planeaste.",
+   llevas:"Un plan para cumplir tus metas a lo largo del año y la confianza de que puedes mantenerlas.",
+   img:"assets/08-ruta-accion.jpg",esc:"Una mujer sube unos escalones de piedra hacia la luz"}
+];
+var X=["12%","37%","63%","88%"], Y=["58.6%","31%","65.5%","34.5%"];
+var ol=document.getElementById("estaciones"), tarjeta=document.getElementById("tarjeta-ruta");
+var avance=document.getElementById("trazo-avance"), largo=0;
+try{largo=avance.getTotalLength(); avance.style.strokeDasharray=largo; avance.style.strokeDashoffset=largo;}catch(e){}
+var botones=[], actual=0;
+encuentros.forEach(function(e,i){
+  var li=document.createElement("li");
+  var b=document.createElement("button"); b.type="button"; b.className="est"; b.setAttribute("aria-pressed","false");
+  b.style.setProperty("--x",X[i]); b.style.setProperty("--y",Y[i]);
+  b.innerHTML='<span class="n">'+e.n+'</span><span class="t">'+esc(e.t)+'</span><span class="m">'+esc(e.corto)+'</span><span class="m h">'+esc(e.h)+'</span>';
+  b.addEventListener("click",function(){mostrar(i);});
+  li.appendChild(b); ol.appendChild(li); botones.push(b);
+});
+function mostrar(i){
+  actual=i; var e=encuentros[i];
+  botones.forEach(function(b,j){b.setAttribute("aria-pressed",j===i);b.classList.toggle("hecha",j<i);});
+  if(largo) avance.style.strokeDashoffset=largo*(1-i/(encuentros.length-1));
+  tarjeta.innerHTML='<img class="foto" src="'+esc(e.img)+'" width="1254" height="1254" alt="'+esc(e.esc)+'">'+
+    '<div class="tarjeta-cuerpo"><div class="cuando"><span>'+esc(e.fecha)+'</span><span>'+esc(e.hora)+' (Colombia)</span><span class="p">En vivo</span></div>'+
+    '<h3>Taller '+e.n+' · '+esc(e.t)+'</h3>'+
+    '<p class="linea-t"><b>Trabajamos</b>'+esc(e.trabajamos)+'</p><p class="linea-t"><b>Te llevas</b>'+esc(e.llevas)+'</p>'+
+    (e.antes?'<div class="pistas"><span>'+esc(e.antes)+'</span></div>':'')+'</div>';
+  document.getElementById("ant").disabled=(i===0); document.getElementById("sig").disabled=(i===encuentros.length-1);
+}
+document.getElementById("ant").addEventListener("click",function(){if(actual>0)mostrar(actual-1);});
+document.getElementById("sig").addEventListener("click",function(){if(actual<encuentros.length-1)mostrar(actual+1);});
+mostrar(0);
+
+/* ===== 8 · Cuenta regresiva y cupos ===== */
+var cierre=new Date(CONFIG.cierre).getTime(), cerrado=false;
+var avisoCupos=document.getElementById("aviso-cupos");
+avisoCupos.textContent=(typeof CONFIG.cupos==="number")?("Solo "+CONFIG.cupos+" cupos"):"Cupos limitados";
+function tic(){
+  var d=cierre-Date.now();
+  if(d<=0){
+    cerrado=true; d=0;
+    document.getElementById("titulo-cupos").textContent="Las inscripciones están cerradas";
+    document.getElementById("enviar").disabled=true;
+  }
+  document.getElementById("c-d").textContent=Math.floor(d/864e5);
+  document.getElementById("c-h").textContent=Math.floor(d%864e5/36e5);
+  document.getElementById("c-m").textContent=Math.floor(d%36e5/6e4);
+}
+tic(); setInterval(tic,30000);
+
+/* ===== Formulario → Apps Script ===== */
+var form=document.getElementById("form"), estado=document.getElementById("estado"), enviar=document.getElementById("enviar");
+function mensaje(clase,txt){estado.className="estado "+clase; estado.textContent=txt;}
+form.addEventListener("submit",function(ev){
+  ev.preventDefault();
+  if(cerrado){mensaje("mal","Las inscripciones ya cerraron.");return;}
+  if(form.web.value){return;} // trampa antirrobots
+  if(!form.checkValidity()){form.reportValidity();return;}
+  if(!CONFIG.appsScriptUrl){mensaje("mal","El formulario aún no está conectado. Escríbenos y te inscribimos.");return;}
+  var datos={
+    nombre:form.nombre.value.trim(), email:form.email.value.trim(), whatsapp:form.whatsapp.value.trim(),
+    pais:form.pais.value.trim(), ciudad:form.ciudad.value.trim(),
+    comunidad:(form.querySelector('input[name="comunidad"]:checked')||{}).value||"",
+    temas:[].map.call(form.querySelectorAll('input[name="temas"]:checked'),function(i){return i.value;}).join(", "),
+    meta2027:form.meta2027.value.trim(), compromiso:"Sí", privacidad:"Sí", origen:location.href
+  };
+  enviar.disabled=true; enviar.textContent="Enviando…"; mensaje("","");
+  var opciones={method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(datos)};
+  function exito(){
+    form.reset();
+    mensaje("ok","¡Listo! Tu inscripción quedó registrada. Te escribiremos por correo o WhatsApp para confirmar tu cupo.");
+    enviar.textContent="Inscripción enviada";
+  }
+  function fallo(){
+    enviar.disabled=false; enviar.textContent="Quiero mi cupo";
+    mensaje("mal","No pudimos enviar tu inscripción. Inténtalo de nuevo en unos minutos.");
+  }
+  fetch(CONFIG.appsScriptUrl,opciones).then(function(r){return r.json();}).then(function(j){
+    if(j&&j.ok){exito();}else{fallo();}
+  }).catch(function(){
+    // Si el navegador bloquea leer la respuesta, el envío suele haberse hecho: se reintenta sin leerla.
+    fetch(CONFIG.appsScriptUrl,{method:"POST",mode:"no-cors",headers:opciones.headers,body:opciones.body}).then(exito).catch(fallo);
+  });
+});
+})();
+</script>
+</body>
+</html>
