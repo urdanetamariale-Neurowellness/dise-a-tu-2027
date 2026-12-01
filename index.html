@@ -507,8 +507,16 @@ body.con-regalo{overflow:hidden}
   .fila{grid-template-columns:minmax(0,1fr)}
   .form{padding:24px 20px}
   .tarjeta .foto{min-height:0;height:auto;aspect-ratio:1/1}
-  .regalo .foto{order:-1;aspect-ratio:3/2;max-height:30vh;width:100%;border-radius:var(--r-l)}
-  .regalo .c{gap:22px}
+  .regalo{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .regalo .c{gap:0;padding-top:34px;padding-bottom:calc(36px + env(safe-area-inset-bottom,0px));align-content:start;align-items:start}
+  .regalo .txt-wrap{display:contents}
+  .regalo-logos{order:-2;margin-bottom:16px}
+  .regalo-logos img.neos{height:60px}
+  .regalo .foto{order:-1;aspect-ratio:16/9;width:100%;border-radius:var(--r-l);margin-bottom:22px}
+  .regalo .etq{margin-bottom:10px;font-size:.72rem}
+  .regalo h1{font-size:clamp(1.9rem,8.6vw,2.4rem);margin-bottom:14px}
+  .regalo p.txt{font-size:1rem;margin-bottom:22px}
+  .regalo .micro{margin-top:14px}
   .metas{grid-template-columns:minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){.regalo{transition:none}}
@@ -521,7 +529,7 @@ body.con-regalo{overflow:hidden}
   <svg class="luces" aria-hidden="true" width="100%" height="64"><defs><pattern id="pl" width="180" height="64" patternUnits="userSpaceOnUse"><path d="M0,8 Q90,44 180,8" fill="none" stroke="#7E5467" stroke-width="1.8"/><g><line x1="25.2" y1="16.7" x2="25.2" y2="21.7" stroke="#7E5467" stroke-width="1.5"/><circle cx="25.2" cy="27.7" r="6" fill="#E9C8C8"/></g><g><line x1="68.4" y1="25.0" x2="68.4" y2="30.0" stroke="#7E5467" stroke-width="1.5"/><circle cx="68.4" cy="36.0" r="6" fill="#D99A8F"/></g><g><line x1="111.6" y1="25.0" x2="111.6" y2="30.0" stroke="#7E5467" stroke-width="1.5"/><circle cx="111.6" cy="36.0" r="6" fill="#2FD4EE"/></g><g><line x1="154.8" y1="16.7" x2="154.8" y2="21.7" stroke="#7E5467" stroke-width="1.5"/><circle cx="154.8" cy="27.7" r="6" fill="#F3E1DF"/></g></pattern></defs><rect width="100%" height="64" fill="url(#pl)"/></svg>
   <div class="nieve" id="nieve" aria-hidden="true"></div>
   <div class="c">
-    <div>
+    <div class="txt-wrap">
       <div class="regalo-logos">
         <img class="neos" src="assets/logo-neos5-recorte.jpg" alt="Neos5">
         <span class="sep" aria-hidden="true"></span>
